@@ -17,10 +17,12 @@ $\ Fields = [ Software, Data, DataScience, Systems, Ecology, Computational ] \ti
  -->
 
 
-[<kbd> <br> Website ➜ <br> </kbd>](https://billspat.com) [<kbd> <br> Work Code ➜ <br> </kbd>](https://gitlab.msu.edu/billspat) [<kbd> <br> ORCID ➜ <br> </kbd>](https://orcid.org/0000-0003-4235-255X)
+<!-- [<kbd> <br> Website ➜ <br> </kbd>](https://billspat.com) --> 
+[<kbd> <br> Work Code ➜ <br> </kbd>](https://gitlab.msu.edu/billspat) [<kbd> <br> ORCID ➜ <br> </kbd>](https://orcid.org/0000-0003-4235-255X)
 
 
-<sub> *Affliations* : [ICER](https://icer.msu.edu) &nbsp; • &nbsp; [Enviroweather](https://enviroweather.msu.edu) &nbsp; • &nbsp; [MSU SpaCElab](https://www.communityecologylab.com/) </sub>
+<sub> *Affliations* : [ICER](https://icer.msu.edu) &nbsp; • &nbsp; [Enviroweather](https://enviroweather.msu.edu) &nbsp; • &nbsp; [MSU SpaCElab](https://www.communityecologylab.com/) • &nbsp; [MSU IBEEM](https://ibeem.msu.edu/)
+</sub>
 
 </div>
 
